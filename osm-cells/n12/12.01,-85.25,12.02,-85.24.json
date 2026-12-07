@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":12.01,"west":-85.25,"north":12.02,"east":-85.24},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1291172371",12.01775,-85.24979,"Monte Grande","landuse/residential"],["node/6441594753",12.01827,-85.24785,"Escuela","amenity/school"]]}

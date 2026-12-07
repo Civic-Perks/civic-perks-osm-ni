@@ -1,0 +1,85 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "NI",
+  "name": "Nicaragua"
+ },
+ "at": "2026-12-07T01:21:22Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 60124,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 12071,
+   "bytes": 899751,
+   "south": 10.5313,
+   "north": 12.0528
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 11960,
+   "bytes": 899724,
+   "south": 12.0528,
+   "north": 12.1465
+  },
+  {
+   "file": "places/part-0003.json",
+   "count": 11985,
+   "bytes": 899768,
+   "south": 12.1464,
+   "north": 12.5786
+  },
+  {
+   "file": "places/part-0004.json",
+   "count": 11932,
+   "bytes": 899801,
+   "south": 12.5786,
+   "north": 13.1812
+  },
+  {
+   "file": "places/part-0005.json",
+   "count": 12176,
+   "bytes": 837672,
+   "south": 13.1812,
+   "north": 15.007
+  }
+ ],
+ "bytes": 4436716,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "count": 28417,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 12467,
+    "bytes": 899734,
+    "south": 10.7048,
+    "north": 12.4988
+   },
+   {
+    "file": "cities/part-0002.json",
+    "count": 12576,
+    "bytes": 899749,
+    "south": 12.4988,
+    "north": 13.5685
+   },
+   {
+    "file": "cities/part-0003.json",
+    "count": 3374,
+    "bytes": 240811,
+    "south": 13.5684,
+    "north": 15.0282
+   }
+  ],
+  "bytes": 2040294,
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+ },
+ "repository": "civic-perks-osm-ni",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 15286
+}

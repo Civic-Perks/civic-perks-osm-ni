@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":12.34,"west":-83.69,"north":12.35,"east":-83.68},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1203392264",12.34032,-83.68687,"","man_made/pier"],["node/6820856188",12.34071,-83.68568,"","amenity/school"]]}

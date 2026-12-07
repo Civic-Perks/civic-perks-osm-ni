@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":11.22,"west":-85.83,"north":11.23,"east":-85.82},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3883811513",11.22687,-85.82033,"","amenity/school"],["way/1478846355",11.22775,-85.82415,"El Carrizal","landuse/residential"]]}
