@@ -4,8 +4,9 @@ The named places and the cities of **Nicaragua** (NI), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 60,124 places in 5 part(s) of this repository
-- 28,417 cities, towns, villages and hamlets in 3 file(s) under `cities/`
+- 60,150 places in 5 part(s) of this repository
+- 28,432 cities, towns, villages and hamlets in 3 file(s) under `cities/`
+- 6,474 transport stops and 206 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
@@ -15,7 +16,7 @@ country's OpenStreetMap extract by `mirror/country_jobs/` in the Civic Perks rep
 
 ## Cities
 
-The cities and towns this repository names — **19 cities**, **140 towns** and 28,258 smaller settlements, 28,417 rows in all:
+The cities and towns this repository names — **19 cities**, **140 towns** and 28,273 smaller settlements, 28,432 rows in all:
 
 | City | Kind | Latitude | Longitude |
 | --- | --- | ---: | ---: |
@@ -32,7 +33,7 @@ The cities and towns this repository names — **19 cities**, **140 towns** and 
 | Juigalpa | city | 12.1061 | -85.3652 |
 | León | city | 12.4350 | -86.8789 |
 | Managua | city | 12.1547 | -86.2737 |
-| Masaya | city | 11.9740 | -86.0960 |
+| Masaya | city | 11.9736 | -86.0960 |
 | Matagalpa | city | 12.9284 | -85.9185 |
 | Ocotal | city | 13.6319 | -86.4744 |
 | Rivas | city | 11.4389 | -85.8287 |
